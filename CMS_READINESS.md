@@ -6,7 +6,7 @@ chrome: { header_lines: "95-170 (parfum-walet-medan.html, varian kanonik)", foot
 analytics: { gtm: "GTM-K8F59DT", ga4_property_id: "", tiktok: "", fb_verify: "", adsense: "" }
 brand: { primary: "#e1bb48", font: "Work Sans (body) / Poppins (heading)", logo: "/wp-content/uploads/2021/07/cropped-logo-parfumwalet.png", favicon: "/wp-content/uploads/2021/07/cropped-favicon-32x32.png" }
 ecosystem_menu: absent
-contact: { wa: "https://con.tact.my.id/fairuz-0196-parfumwaletcom (0877 2526 0196)", email: "sales@markaswalet.com" }
+contact: { wa: "https://wa.me/6287725260196 (0877 2526 0196; penyingkat con.tact.my.id mati sejak Des 2026)", email: "sales@markaswalet.com" }
 media: { local_mb: 67, hotlink: "blogspot:24unique/151pages, gravatar:36" }
 content: { articles: 49, kota_unique: 102, kota_admin_level: kota }
 cleanup:
