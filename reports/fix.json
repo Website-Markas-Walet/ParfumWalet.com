@@ -1,0 +1,2315 @@
+{
+  "site": "https://parfumwalet.com",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/cms/layout-template",
+      "score": 44,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_txt",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/hama-cicak-walet",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/hama-kelelawar-walet",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/hama-sriti-walet",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/hama-tikus-walet",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/manfaat-sarang-walet",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-ambon",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-balikpapan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-banda-aceh",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bandar-lampung",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bandung",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-banjar",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-banjarbaru",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-banjarmasin",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-batam",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-batang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-batu",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bau-bau",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bekasi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bengkulu",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bima",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-binjai",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bitung",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-blitar",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-blora",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bogor",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bojonegoro",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bontang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-boyolali",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-brebes",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-bukit-tinggi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-burung-walet-betah",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-cilacap",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-cilegon",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-cimahi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-cirebon",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-denpasar",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-depok",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-dumai",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-gorontalo",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-gresik",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jakarta-barat",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jakarta-pusat",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jakarta-selatan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jakarta-timur",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jakarta-utara",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jambi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jayapura",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-jepara",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-kediri",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-kepulauan-seribu",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-kudus",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-kunci-produktivitas-sarang-walet-meroket",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-kupang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-lamongan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-langsa",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-lhokseumawe",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-lubuklinggau",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-lumajang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-madiun",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-magelang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-magetan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-makassar",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-malang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-manado",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-mataram",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-medan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-metro",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-mojokerto",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-nganjuk",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-ngawi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pacitan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-padang-sidempuan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-padang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-palangkaraya",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-palembang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-palopo",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-palu",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pangkalpinang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-parepare",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pasuruan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pati",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pekalongan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pekanbaru",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pematangsiantar",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-pontianak",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-prabumulih",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-probolinggo",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-salatiga",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-samarinda",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-semarang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-serang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-sidoarjo",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-singkawang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-solo",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-sorong",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-sukabumi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-surabaya",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-surakarta",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tangerang-selatan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tangerang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tanjungbalai",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tanjungpinang",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tarakan",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tasikmalaya",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tebingtinggi",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tegal",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-ternate",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-tuban",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/parfum-walet-yogyakarta",
+      "score": 57,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/proses-sarang-walet-kuning",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/proses-sarang-walet-merah",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-2x3",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-3x7",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-4x10",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-4x12",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-4x4",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-4x6",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-4x8",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-5x15",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-6x12",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-6x8",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-8x12",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-asbes",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-baja-ringan",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-beton",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-grc",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-kayu",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/rumah-walet-papan",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-anak",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-arah-lmb-walet-terbaik",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/walet-untuk-asam-lambung",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-asma",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-batuk",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-bayi",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-covid",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-dbd",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-diabetes",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-gerd",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-ibu-hamil",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-jenis-jenis-lmb-rumah-walet",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/walet-untuk-jerawat",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-jumlah-lmb-rumah-walet",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/walet-untuk-kanker",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-kecantikan",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-kesehatan",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-kulit",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-lambung",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-lubang-masuk-burung-walet-panduan-lengkap",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/walet-untuk-maag",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-metodologi-harga-acuan-sarang-walet",
+      "score": 75,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/walet-untuk-paru",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-program-hamil",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-rambut",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-sesak-nafas",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-ukuran-lmb-walet-ideal",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "indegree",
+        "click_depth",
+        "title",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/walet-untuk-vitalitas",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/walet-untuk-wajah",
+      "score": 42,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/astra-sites/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/wp-content/uploads/wpforms/cache/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
